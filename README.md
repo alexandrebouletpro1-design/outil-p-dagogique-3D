@@ -52,3 +52,9 @@ Les dépendances npm n'ont pas pu être téléchargées dans l'environnement de 
 ## V0.2 — Parcours débutant
 
 Le mode Comprendre s'ouvre par défaut : cinq notions, puis le guide des commandes du panneau avant (manuel français, section 3.1). Les commandes simulées peuvent être localisées sur la machine ; les autres sont documentées sans prétendre reproduire leur comportement. Le premier beat indique le prochain bouton attendu. La V0.2 conserve le moteur V0.1. Le guide est isolé dans `src/machines/guide.js` pour faciliter les extensions. Le rendu WebGL et les interactions tactiles restent à tester dans un navigateur.
+
+### V0.3 — écran pédagogique
+Écran Canvas 128×64 intégré à la scène et affichage agrandi. Pages SRC (Oneshot), FLTR, AMP, LFO et TRIG inspirées du manuel officiel OS 1.54 (chapitres 6 et 11). Reconstitution graphique approximative, pas un firmware. Les encodeurs fonctionnent en mode Libre ; seuls le volume, la fréquence et la résonance du filtre et la hauteur des percussions tonales ont un effet audio partiel. Les autres paramètres sont des démonstrations visuelles. Les sous-pages, menus, plages exactes et glyphes restent à compléter. Le rendu WebGL doit être vérifié sur navigateur.
+
+## V0.4 — Interface atelier
+Sur ordinateur : scène 3D fixe, panneaux indépendants, commandes auxiliaires repliables. Sur mobile : défilement naturel. Le catalogue conserve ses éléments DOM pendant la sélection. Validation visuelle WebGL encore nécessaire.

@@ -7,6 +7,8 @@ export const machine={id:'digitakt',name:'Elektron Digitakt',asset:'/machines/di
 {id:'tempo',label:'TEMPO',x:-.7,y:1.582,z:.61,w:.25,h:.25,description:'Règle la vitesse du rythme.'},
 {id:'level',label:'LEVEL',x:-2.461,y:2.346,z:.89,w:.32,h:.32,description:'Règle le volume de la piste active.'},
 {id:'master',label:'MASTER',x:-2.461,y:2.936,z:.89,w:.32,h:.32,description:'Règle le volume général.'},
+...['trigparams','src','fltr','amp','lfo'].map((id,i)=>({id,label:['TRIG','SRC','FLTR','AMP','LFO'][i],x:[-.031,.413,.856,1.302,1.743][i],y:1.833,z:.61,w:.25,h:.25,description:'Page de paramètres'})),
+...Array.from({length:8},(_,i)=>({id:'encoder'+i,label:'ABCDEFGH'[i],x:[-.012,.575,1.162,1.744][i%4],y:i<4?2.946:2.346,z:.89,w:.32,h:.32,description:'Encodeur du paramètre affiché'})),
 ...Array.from({length:16},(_,i)=>({id:`step${i}`,label:String(i+1),x:xs[i%8],y:i<8?.528:.005,z:.61,w:.405,h:.405,description:`Pas ${i+1} du séquenceur. En mode TRK, sélectionne une piste audio parmi les huit premières.`}))]};
 export const lessons=[
 {title:'Entrer en mode grille',instruction:'Appuie sur REC pour commencer à programmer des notes.',targets:['rec'],done:s=>s.record},
